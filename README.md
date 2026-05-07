@@ -10,15 +10,15 @@ pub struct Mikku {
     pub periphs: (&str, &str),
 }
 
-impl Mikku {
-    pub fn new() -> Self {
+impl Default for Mikku {
+    fn default() -> Self {
          Mikku {
             name: "Mikku",
             location: "Vantaa, Finland",
             languages: vec!["rs", "ts", "go"],
             editor: "Neovim",
             os: "Arch Linux",
-            periphs: ("Corne 58 split keyboard", "MX Master 4s"),
+            periphs: ("Corne v4 with Gateron Pro Milky Yellows", "MX Master 4s"),
         }
     }
 }
