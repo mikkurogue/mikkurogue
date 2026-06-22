@@ -8,6 +8,7 @@ pub struct Mikku {
     pub editor: &str,
     pub os: &str,
     pub periphs: (&str, &str),
+    pub layouts: (&str, &str)
 }
 
 impl Default for Mikku {
@@ -18,8 +19,9 @@ impl Default for Mikku {
             languages: vec!["rs", "ts", "go"],
             editor: "Neovim",
             os: "Arch Linux",
-            periphs: ("Corne v4 with Gateron Pro Milky Yellows", "MX Master 4s"),
-        }
+            periphs: ("Dilemma v3 with ambient twilight", "MX Master 4s"),
+            layouts: ("QWERTY", "colemak dh"])
+       }
     }
 }
 
