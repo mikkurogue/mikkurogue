@@ -18,7 +18,7 @@ impl Default for Mikku {
             editor: "Neovim",
             os: "Arch Linux",
             periphs: ("Dilemma v3 with ambient twilight", "MX Master 4s"),
-            layouts: ("QWERTY", "colemak dh"])
+            layouts: ("qwerty", "colemak")
        }
     }
 }
